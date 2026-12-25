@@ -1,0 +1,34 @@
+:root {
+  --bg-void: #020205;
+  --text-primary: #f4f6fb;
+  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  color-scheme: dark;
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  background-color: var(--bg-void);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: var(--bg-void);
+}
+
+body {
+  overflow-x: hidden;
+}
